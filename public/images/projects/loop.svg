@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="1200" height="675">
+  <rect width="800" height="450" fill="#1c3f37"/>
+  <circle cx="690" cy="70" r="150" fill="#d5f56b" opacity=".07"/>
+  <g transform="translate(70 70)">
+    <rect width="96" height="96" rx="24" fill="#d5f56b"/>
+    <path d="M38 58 L58 38 M30 50 a14 14 0 0 1 0-20 l6-6 a14 14 0 0 1 20 0 M66 46 a14 14 0 0 1 0 20 l-6 6 a14 14 0 0 1-20 0" fill="none" stroke="#1c3f37" stroke-width="8" stroke-linecap="round"/>
+    <text x="122" y="70" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f4f5f0" letter-spacing="-2">Loop</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#f4f5f0">
+    <rect x="70" y="210" width="300" height="170" rx="18" fill="#f4f5f0"/>
+    <text x="94" y="250" fill="#1c3f37" font-weight="700">Today's plan</text>
+    <g fill="#1c3f37" font-size="17">
+      <circle cx="104" cy="283" r="9" fill="#d5f56b"/><text x="124" y="289">Review · 4 due</text>
+      <circle cx="104" cy="316" r="9" fill="#dfe5dc"/><text x="124" y="322">Coding · 0 / 3</text>
+      <circle cx="104" cy="349" r="9" fill="#dfe5dc"/><text x="124" y="355">System design</text>
+    </g>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" font-size="17">
+    <rect x="400" y="210" width="330" height="170" rx="18" fill="#172b26"/>
+    <text x="424" y="250" fill="#c792ea">def</text><text x="466" y="250" fill="#82aaff">solve</text><text x="520" y="250" fill="#f4f5f0">(nums):</text>
+    <text x="444" y="280" fill="#f4f5f0">seen = {}</text>
+    <text x="444" y="310" fill="#c792ea">for</text><text x="484" y="310" fill="#f4f5f0">i, x in enumerate(nums):</text>
+    <rect x="424" y="336" width="190" height="30" rx="10" fill="#d5f56b"/>
+    <text x="438" y="357" fill="#1c3f37" font-family="Helvetica, Arial, sans-serif" font-weight="700">✓ 6 / 6 tests passed</text>
+  </g>
+</svg>
