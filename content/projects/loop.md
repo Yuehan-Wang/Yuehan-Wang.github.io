@@ -10,6 +10,6 @@ I wanted to practise for interviews every day without deciding what to do each t
 
 The 75 coding problems are grouped into 26 patterns, each starting with a small skeleton to write from memory. Code runs and is graded in the browser, in Python or JavaScript. Solved problems come back after 1, 3, 7, 14 and 30 days, sooner if I needed a hint. System design has a seven-lesson walkthrough of a chat app, 67 foundation lessons and 11 mock interviews, in English and Chinese.
 
-I wrote the spec and use it daily; Claude wrote most of the code. Progress syncs across devices when you sign in.
+Claude wrote most of the code from my spec and screenshots; I used it and kept telling it what felt off. Progress syncs across devices when you sign in.
 
 [Open Loop](https://loop-practice-930d73.web.app/)

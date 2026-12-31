@@ -10,6 +10,6 @@ I wanted a management game I could actually play. Most sims pan the camera aroun
 
 You grow crops, buy what you can't grow, price the menu, train staff and research new dishes. Each day ends with a receipt, and the P&L compares your food, labour and rent costs with a real restaurant's, so when you lose money you can see why.
 
-Claude wrote the code while I playtested. It runs in English and Chinese, and signing in with Google saves your progress.
+Claude wrote most of the code; I played it and kept telling it what felt off. It runs in English and Chinese, and signing in with Google saves your progress.
 
 [Play Farm to Table](https://farm-to-table-8879.web.app/)
