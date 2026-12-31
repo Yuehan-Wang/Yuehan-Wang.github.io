@@ -1,6 +1,6 @@
 ---
 title: "Smart DCA"
-description: "DCA that buys more when good assets are cheap and less when they're overheated."
+description: "Dollar-cost averaging that buys more when quality assets are cheap."
 imageUrl: '/images/projects/smartdca.svg'
 date: "2025-11-05"
 visible: true

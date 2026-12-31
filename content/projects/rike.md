@@ -1,15 +1,15 @@
 ---
-title: "日课 · Daily Lessons"
-description: "A small course I take every day on AI agents, agentic security and data. Claude writes the lessons and grades me."
+title: "Daily Lessons"
+description: "A course I take every morning on AI agents, agentic security and data."
 imageUrl: '/images/projects/rike.svg'
 date: "2026-11-07"
 visible: true
 ---
 
-日课 ("daily lesson") is how I keep learning outside work: AI agents, agentic security, and data platforms on Azure.
+Daily Lessons is how I keep learning outside work: AI agents, agentic security, and data platforms on Azure.
 
-I pick a topic, Claude writes a lesson based on what I already know, and then quizzes me. I need 90% before anything that builds on it unlocks, so I can't fake my way through. It skips what AI can just write for me, like query syntax, and spends the time on how things actually work and how to tell when an AI's answer is wrong.
+I pick a topic, Claude writes a lesson from what I already know, then quizzes me. Anything that builds on it stays locked until I score 90%. It skips what an AI can write for me, like query syntax, and spends the time on how things work and how to catch an AI's wrong answer.
 
-A short industry brief and podcast also land in my inbox every morning.
+A short industry brief and podcast also arrive in my inbox each morning.
 
-[Open 日课](/learn/) (private, so it only opens for me)
+[Open Daily Lessons](/learn/) (private, so it only opens for me)

@@ -1,15 +1,15 @@
 ---
 title: "Loop"
-description: "A daily practice app for Python interviews: coding exercises graded in the browser, spaced reviews, and a bilingual system design course."
+description: "Daily interview practice: pattern drills, spaced reviews and a system design course."
 imageUrl: '/images/projects/loop.svg'
 date: "2026-12-30"
 visible: true
 ---
 
-I wanted one place to practise for interviews every day without deciding what to do each time. Loop opens on today's plan: the reviews that are due, a few coding problems, one pattern drill and one system design lesson.
+I wanted to practise for interviews every day without deciding what to do each time. Loop opens on today's plan: a short warm-up where I name the pattern behind a few problems, the reviews that are due, new problems along a pattern ladder, and one system design lesson.
 
-There are 75 original Python exercises across the usual topics (arrays, two pointers, trees, graphs, DP and so on), and your code is tested right in the browser, so nothing runs on a server. Reviews come back after 1, 3, 7, 14 and 30 days, and if I peeked at a hint or the answer, it comes back sooner. The system design part has a short course on how a chat app works, 31 foundation lessons (including a set on security) and three mock interviews, in English and Chinese.
+The 75 coding problems are grouped into 26 patterns, each starting with a small skeleton to write from memory. Code runs and is graded in the browser, in Python or JavaScript. Solved problems come back after 1, 3, 7, 14 and 30 days, sooner if I needed a hint. System design has a seven-lesson walkthrough of a chat app, 67 foundation lessons and 11 mock interviews, in English and Chinese.
 
-Claude wrote most of the code from my spec and screenshots; I used it and kept telling it what felt off. Sign in with Google or GitHub and your progress syncs between devices.
+I wrote the spec and use it daily; Claude wrote most of the code. Progress syncs across devices when you sign in.
 
 [Open Loop](https://loop-practice-930d73.web.app/)
